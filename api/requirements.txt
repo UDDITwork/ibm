@@ -1,0 +1,41 @@
+# FastAPI and server
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+gunicorn>=21.2.0
+python-multipart>=0.0.6
+
+# Database - SQLAlchemy with Turso
+sqlalchemy>=2.0.25
+sqlalchemy-libsql>=0.1.0
+alembic>=1.13.1
+
+# Cloud Storage - Cloudinary
+cloudinary>=1.36.0
+
+# Anthropic
+anthropic>=0.18.1
+
+# Document processing - Basic
+pypdf2>=3.0.1
+pdfplumber>=0.10.3
+python-docx>=1.1.0
+
+# Document processing - Advanced (Docling + VLM)
+docling>=2.68.0
+docling-core>=2.0.0
+google-generativeai>=0.8.0
+llama-cloud-services>=0.6.0
+Pillow>=10.0.0
+
+# Vector database - Pinecone
+pinecone>=5.0.0
+sentence-transformers>=2.3.1
+
+# Export
+reportlab>=4.0.9
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.5.3
+pydantic-settings>=2.1.0
+httpx>=0.26.0
